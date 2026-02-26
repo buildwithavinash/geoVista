@@ -1,0 +1,179 @@
+:root {
+    --color-bg : #ebf2fa;
+    --color-white : #ffffff;
+    --color-text : #222222;
+    --color-surface : #5e7ce2;
+    --color-accent : #4472ca;
+    --color-border : #efefef;
+}
+
+body {
+    background-color: var(--color-bg);
+    color: var(--color-text);
+    padding: 24px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/* dropdown */
+
+.hidden {
+    display: none;
+}
+
+.dropdown {
+    position: relative;
+    margin: 10px 0;
+}
+
+.dropdown__menu {
+    position: absolute;
+    width: 100%;
+    background: white;
+    border: 1px solid var(--color-border);
+    cursor: pointer;
+    z-index: 999;
+}
+
+.dropdown__menu div {
+    padding: 8px;
+}
+
+.dropdown__menu div:hover {
+    background: var(--color-accent);
+    color: var(--color-white);
+}
+
+/* sort dropdown */
+
+.sort__dropdown {
+    position: relative;
+    margin: 10px 0;
+    width: 100px;
+}
+
+.sortBy__menu {
+    position: absolute;
+    width: 100%;
+    background: white;
+    border: 1px solid var(--color-border);
+    cursor: pointer;
+}
+
+.sortBy__menu div {
+    padding: 8px;
+}
+
+.sortBy__menu div:hover {
+    background: var(--color-accent);
+    color: var(--color-white);
+}
+
+
+.dropdownToggle, .sortbyToggle {
+    border: 1px solid var(--color-text);
+    background-color: var(--color-surface);
+    color: var(--color-white);
+    padding: 4px 8px;
+    border-radius: 12px;
+}
+/* modal */
+.modal__overlay.hidden {
+    display: none;
+}
+.modal__overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.4);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.modal {
+    background: var(--color-bg);
+    color: var(--color-text);
+    width: 400px;
+    max-width: 90%;
+    padding: 20px;
+    border-radius: 12px;
+    position: relative;
+}
+
+.modal__close {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    cursor: pointer;
+}
+
+/* app container */
+
+.app__container {
+    padding: 12px 16px;
+    text-align: center;
+}
+
+.logo {
+    font-size: 3.4rem;
+    color: var(--color-accent);
+    margin-bottom: 12px;
+}
+/* countries container */
+
+#countries {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 24px;
+}
+
+.country__card {
+    border: 1px solid var(--color-surface);
+    text-align: center;
+    padding: 24px;
+    border-radius: 12px;
+    cursor: pointer;
+}
+
+.country__name {
+    text-align: center;
+}
+
+/* input */
+
+#userQuery {
+   padding: 4px 6px;
+   border: 12px;
+   border-radius: 8px;
+    outline: 1px solid transparent;
+    width: 200px;
+    transition: all 0.3s ease;
+}
+
+#userQuery:focus {
+    outline: 1px solid var(--color-accent);
+    width: 400px;
+}
+
+
+.search__btn {
+    border: none;
+    background-color: var(--color-accent);
+    color: var(--color-white);
+    padding: 4px 6px;
+    border-radius: 8px;
+}
+
+.filters__containers {
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    gap: 12px;
+}
+
+.sort__dropdown {
+    margin-right: 12px;
+}

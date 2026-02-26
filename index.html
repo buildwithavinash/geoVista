@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GeoVista - View of the World</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app__container">
+         <h1 class="logo">GeoVista</h1>
+
+    <form action="" autocomplete="off">
+
+        <input type="text" name="userQuery" id="userQuery" placeholder="Search for a country...">
+
+        <button type="submit" class="search__btn">Search</button>
+    </form>
+
+    <div class="filters__containers">
+
+        <div class="dropdown">
+
+            <button class="dropdownToggle">
+                Filter by Region 🔽
+            </button>
+
+            <div class="dropdown__menu hidden">
+                <div data-region="">All</div>
+                <div data-region="Africa">Africa</div>
+                <div data-region="Americas">Americas</div>
+                <div data-region="Asia">Asia</div>
+                <div data-region="Europe">Europe</div>
+                <div data-region="Oceania">Ocenia</div>
+            </div>
+        </div>
+
+        <div class="sort__dropdown">
+
+            <button class="sortbyToggle">
+                Sort By ⇅
+            </button>
+
+            <div class="sortBy__menu hidden">
+                <div data-sort="nameAsc">Name ↑</div>
+                <div data-sort="nameDesc">Name ↓</div>
+                <div data-sort="popAsc">Population ↑</div>
+                <div data-sort="popDesc">Population ↓</div>
+            </div>
+        </div>
+
+    </div>
+    <div id="countries"></div>
+
+    <div class="modal__overlay hidden">
+        <div class="modal">
+
+            <button class="modal__close">X</button>
+
+            <div class="modalContent"></div>
+        </div>
+    </div>
+    </div>
+   
+
+    <script src="app.js"></script>
+</body>
+</html>
